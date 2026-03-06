@@ -142,11 +142,6 @@ This assignment demonstrates:
 - API documentation with automatic OpenAPI/Swagger generation
 - Python list comprehensions and data manipulation
 
-## Author
 
-[Your Name]
+Basutkar Jeshwanth - IN226043802
 Innomatics Research Labs - Assignment 1
-
-## License
-
-This project is for educational purposes as part of Innomatics Research Labs curriculum.
